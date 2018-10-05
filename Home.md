@@ -1,4 +1,4 @@
-Welcome to the wiki of the WARR Exploration Team!
+Welcome to the wiki of the WARR Exploration Team!`\n`
 All documents, theories and interested information are written here.
 
 If you have any question, dont hesitate to write us! (mail: exploration@warr.de)
