@@ -18,6 +18,8 @@
 
 # Wettbewerb
 * Reise früher planen, Urlaub absprechen
+* Deadline-Abgaben wurden viel zu kurzfristig angegangen
+* Präsentation am gleichen Tag erst angefangen, keine Vorbereitung und Regel-Bezug
 
 # Informatik
 
@@ -38,3 +40,12 @@
 * Read the fucking Manual
 * RTFM!
 * Regeln analysieren, daraus Anforderungen bilden
+* Mehr PR (mit BWLern?)
+* Mehr Leute, Werbung
+* Mehr Ausstellungen und public Outreach
+* **geplantes** Kick-Off
+
+# Kleinzeug
+* Kameras waren keine komplette Einheit
+* Wir brauchen mehr Leute, am besten Ältere
+
