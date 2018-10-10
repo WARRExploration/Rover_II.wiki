@@ -22,8 +22,17 @@
 * Präsentation am gleichen Tag erst angefangen, keine Vorbereitung und Regel-Bezug
 
 # Informatik
+* UML-Modell am Anfang
+* Mehr Leute
+* Simulator zum Testen (Gazebo)
+* modularer
+* Bessere Gliederung
+* Einheitliches Code-Schema, Richtlinien
 
 # Elektronik
+* Funkkontakt abgebrochen beim Wettbewerb
+* Elektromagnetische Kompatibilität am Arsch
+
 
 # Mechanik
 * Subsysteme wurden nicht überprüft, Designfehler nicht gefunden (Arm zu fragil und schwach)
@@ -40,12 +49,14 @@
 * Read the fucking Manual
 * RTFM!
 * Regeln analysieren, daraus Anforderungen bilden
+
+# Orga & HR
 * Mehr PR (mit BWLern?)
 * Mehr Leute, Werbung
 * Mehr Ausstellungen und public Outreach
 * **geplantes** Kick-Off
+* Wir brauchen mehr Leute, am besten Erfahrenere
 
 # Kleinzeug
 * Kameras waren keine komplette Einheit
-* Wir brauchen mehr Leute, am besten Ältere
 
