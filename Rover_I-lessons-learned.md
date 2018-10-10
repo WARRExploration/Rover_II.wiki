@@ -30,9 +30,9 @@
 * Einheitliches Code-Schema, Richtlinien
 
 # Elektronik
-* Funkkontakt abgebrochen beim Wettbewerb
+* **Funkkontakt abgebrochen** beim Wettbewerb
 * Elektromagnetische Kompatibilität am Arsch
-
+* Bodenstation inexistent
 
 # Mechanik
 * Subsysteme wurden nicht überprüft, Designfehler nicht gefunden (Arm zu fragil und schwach)
