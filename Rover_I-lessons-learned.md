@@ -1,0 +1,40 @@
+# Reise
+## Unterkunft
+### negativ
+* sehr weit weg
+* lange Fahrzeiten
+* schlechtes Wlan
+* kein spätes arbeiten on site möglich
+### positiv
+* viel platz beim hotel
+* billig
+* essen war nice
+
+## Fahrt
+* keine Walkie-Talkies für die 2 Autos
+* sehr eng für die Fahrtzeit
+* Autos früher organisieren
+* Elektro-Chill CD verloren
+
+# Wettbewerb
+* Reise früher planen, Urlaub absprechen
+
+# Informatik
+
+# Elektronik
+
+# Mechanik
+* Subsysteme wurden nicht überprüft, Designfehler nicht gefunden (Arm zu fragil und schwach)
+* keine/nicht früh genug Testplattformen für Informatik und ETechnik
+* Mehr Sicherheiten nötig, robustere Systeme!
+* Subsysteme einfacher verschrauben, Zusammenbau im Design berücksichtigen
+* Bauteile modularer gestalten (Motorhalterung austauschbar für andere motoren etc)
+
+# Projektmanagement
+* Zeit: wir hatten keine fucking Zeit um irgendwas vor dem Wettbewerb zu testen!
+* keine Arbeitspakete, keine Fortschrittskontrolle
+* zu wenige Sponsoren, Geld knapp
+* keine Dokumentation
+* Read the fucking Manual
+* RTFM!
+* Regeln analysieren, daraus Anforderungen bilden
