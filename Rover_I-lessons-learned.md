@@ -12,7 +12,7 @@
 
 ## Fahrt
 * keine Walkie-Talkies für die 2 Autos
-* sehr eng für die Fahrtzeit
+* sehr wenig Platz im Auto für die Fahrtzeit
 * Autos früher organisieren
 * Elektro-Chill CD verloren
 
