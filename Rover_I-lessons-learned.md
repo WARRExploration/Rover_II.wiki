@@ -15,6 +15,7 @@
 * sehr wenig Platz im Auto für die Fahrtzeit
 * Autos früher organisieren
 * Elektro-Chill CD verloren
+* Keine Elektro-Chill Schlichtungskomission
 
 # Wettbewerb
 * Reise früher planen, Urlaub absprechen
@@ -37,6 +38,16 @@
 * evt. zu viel Volt auf die Motoren
 * Batterie kann man nicht ganz aufladen, da sonst Treiber/Motoren zu viel Spannung bekommen
 * Daten und Spannungsversorgung für Treiber waren im gleichen Kabel (keine engen radien, inteferenzen)
+* Spannungsmessung- Schaltung hat drift
+* Spannungs für NUC und den Rest richtig trennen
+* Lampe viel zu schwach
+* Ansteuerung für Lampe
+* DcDc-Wandler Wirkungsgrad -> Chargepump
+* Arduino viel zu langsam und zu wenig Speicher
+* Elektronik Box 
+* Bauteile besser organisieren und ufräumen
+* XT-90 Package ausbessern!
+* Rover betreiben und gleichzeitig Akku laden unmöglich
 
 ## rs485
 * Es wurde nicht auf Antwort gewartet --> Kollisionen
@@ -63,6 +74,7 @@
 * Read the fucking Manual
 * RTFM!
 * Regeln analysieren, daraus Anforderungen bilden
+* Erteilte Aufgaben sollen verlässlich erledigt werden!
 
 # Orga & HR
 * Mehr PR (mit BWLern?)
