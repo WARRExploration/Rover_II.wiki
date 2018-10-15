@@ -33,6 +33,15 @@
 * **Funkkontakt abgebrochen** beim Wettbewerb
 * Elektromagnetische Kompatibilität am Arsch
 * Bodenstation inexistent
+* Motoren schneller gedreht als im Dateblatt steht
+* evt. zu viel Volt auf die Motoren
+* Batterie kann man nicht ganz aufladen, da sonst Treiber/Motoren zu viel Spannung bekommen
+* Daten und Spannungsversorgung für Treiber waren im gleichen Kabel (keine engen radien, inteferenzen)
+
+## rs485
+* Es wurde nicht auf Antwort gewartet --> Kollisionen
+* zu langsame baudrate
+* Schirmung nicht auf Masse
 
 # Mechanik
 * Subsysteme wurden nicht überprüft, Designfehler nicht gefunden (Arm zu fragil und schwach)
