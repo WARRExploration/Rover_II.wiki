@@ -59,6 +59,7 @@
 * Wir brauchen mehr Leute, am besten Erfahrenere
 * Wir brauchen Flyer und Visitenkarten für interessierte und Sponsoren
 * Wir brauchen eine Version (vielleicht Mockup) für Messen, das wunderhübsch und clean ist
+* Wir müssen festgelegten Platz auf dem Rover für Sponsoren als Werbefläche planen und diesen dann **verkaufen** gegen Sponsoring
 
 # Kleinzeug
 * Kameras waren keine komplette Einheit
