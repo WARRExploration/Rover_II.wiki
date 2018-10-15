@@ -40,6 +40,7 @@
 * Mehr Sicherheiten nötig, robustere Systeme!
 * Subsysteme einfacher verschrauben, Zusammenbau im Design berücksichtigen
 * Bauteile modularer gestalten (Motorhalterung austauschbar für andere motoren etc)
+* Beim Testen (nach Wettbewerb, auf Sandkasten) kam Sand in einen Motor und zerstörte Hall-Sensor. Also: alles Wasserdicht abdichten damit Sand kein Problem wird! 
 
 # Projektmanagement
 * Zeit: wir hatten keine fucking Zeit um irgendwas vor dem Wettbewerb zu testen!
