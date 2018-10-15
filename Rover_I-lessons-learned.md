@@ -53,6 +53,8 @@
 * Konstruktionsrichtlinie: Bewegliche Teile so bauen, dass Sand nie zwischen zwei eng aneinanderliegende Flächen kommt (Abrasion). Also: genug Abstand zwischen bewegenden Oberflächen und Weg (Löcher), dass Sand wieder runterrieseln kann
 * Optik: Mechanische Seite ist das einzige was man unmittelbar sieht auf Ausstellungen etc, muss also irgendwie schön ausschauen (vielleicht Carbon-Hülle zum aufstecken auf Messen) 
 
+* Kameras waren keine komplette Einheit, Befestigung war im Gehäuse und somit musste man immer die Elektronik heraus nehmen.
+
 # Projektmanagement
 * Zeit: wir hatten keine fucking Zeit um irgendwas vor dem Wettbewerb zu testen!
 * keine Arbeitspakete, keine Fortschrittskontrolle
@@ -74,6 +76,4 @@
 * Wir müssen viel auf Messen/Expos gehen. Die Veranstalter sind oft froh über studentische Projekte (Aussage von TU Fast Leuten) und die Sponsoren sind direkt vorort und zeigen selbst interesse.
 * Persönlichen Kontakt zu Sponsoren pflegen (deshalb ist es bei Startups einfacher, da es dort meist familiärer zugeht) und versuchen den Kontakt immer über Telefon zu suchen (nicht nur Email).
 
-# Kleinzeug
-* Kameras waren keine komplette Einheit
 
