@@ -71,6 +71,8 @@
 * Wir brauchen Flyer und Visitenkarten für interessierte und Sponsoren
 * Wir brauchen eine Version (vielleicht Mockup) für Messen, das wunderhübsch und clean ist
 * Wir müssen festgelegten Platz auf dem Rover für Sponsoren als Werbefläche planen und diesen dann **verkaufen** gegen Sponsoring
+* Wir müssen viel auf Messen/Expos gehen. Die Veranstalter sind oft froh über studentische Projekte (Aussage von TU Fast Leuten) und die Sponsoren sind direkt vorort und zeigen selbst interesse.
+* Persönlichen Kontakt zu Sponsoren pflegen (deshalb ist es bei Startups einfacher, da es dort meist familiärer zugeht) und versuchen den Kontakt immer über Telefon zu suchen (nicht nur Email).
 
 # Kleinzeug
 * Kameras waren keine komplette Einheit
