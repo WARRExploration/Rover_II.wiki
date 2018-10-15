@@ -48,6 +48,8 @@
 * Bauteile besser organisieren und ufräumen
 * XT-90 Package ausbessern!
 * Rover betreiben und gleichzeitig Akku laden unmöglich
+* Instrumentenverstärker für Temperaturmessung Package falsch
+* V_Nuc dierekt an Akku!
 
 ## rs485
 * Es wurde nicht auf Antwort gewartet --> Kollisionen
