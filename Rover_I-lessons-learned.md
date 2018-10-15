@@ -40,7 +40,8 @@
 * Mehr Sicherheiten nötig, robustere Systeme!
 * Subsysteme einfacher verschrauben, Zusammenbau im Design berücksichtigen
 * Bauteile modularer gestalten (Motorhalterung austauschbar für andere motoren etc)
-* Beim Testen (nach Wettbewerb, auf Sandkasten) kam Sand in einen Motor und zerstörte Hall-Sensor. Also: alles Wasserdicht abdichten damit Sand kein Problem wird! 
+* Beim Testen (nach Wettbewerb, auf Sandkasten) kam Sand in einen Motor und zerstörte Hall-Sensor. Also: alles Wasserdicht abdichten damit Sand kein Problem wird!
+* Konstruktionsrichtlinie: Bewegliche Teile so bauen, dass Sand nie zwischen zwei eng aneinanderliegende Flächen kommt (Abrasion). Also: genug Abstand zwischen bewegenden Oberflächen und Weg (Löcher), dass Sand wieder runterrieseln kann
 
 # Projektmanagement
 * Zeit: wir hatten keine fucking Zeit um irgendwas vor dem Wettbewerb zu testen!
