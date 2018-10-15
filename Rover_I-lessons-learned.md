@@ -57,6 +57,8 @@
 * Mehr Ausstellungen und public Outreach
 * **geplantes** Kick-Off
 * Wir brauchen mehr Leute, am besten Erfahrenere
+* Wir brauchen Flyer und Visitenkarten für interessierte und Sponsoren
+* Wir brauchen eine Version (vielleicht Mockup) für Messen, das wunderhübsch und clean ist
 
 # Kleinzeug
 * Kameras waren keine komplette Einheit
