@@ -6,7 +6,7 @@
 * schlechtes Wlan
 * kein spätes arbeiten on site möglich
 ### positiv
-* viel platz beim hotel
+* viel platz beim hotel (Rover basteln vor der Hoteltüre) 
 * billig
 * essen war nice
 
