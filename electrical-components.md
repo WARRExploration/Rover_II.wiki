@@ -2,7 +2,9 @@
 
 ### Energy Storage
 We will use two Batteries with different nominal Voltages. The first one is a 12s 44V 5000mAh LiPothat will deliver current to all motors and other parts eventually harmful to people around the Rover. This Battery will be equipped with an emergency switch (will be discussed in the appropriate section). A Key feature of this battery is the possibility to charge it as two 6s LiPo‘s! This makes charging way easier.
+
 https://www.stefansliposhop.de/Akkus/SLS-XTRON/SLS-XTRON-STICKPACK/SLS-XTRON-5000mAh-12S1P-44-4V-30C-60C-SP::1389.html (30.10.2018)
+
 The second LiPo has 6s 22V 3000mAh. It will be used for our processing unit and therefor feature no emergency capability as this could potentially harm Software and Hardware.
 
 ### Micro controller
