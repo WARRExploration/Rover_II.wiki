@@ -16,3 +16,5 @@ https://www.st.com/resource/en/datasheet/dm00037051.pdf (29.10.2018)
 ### Emergency switch
 We will use the same emergency switch (S100/80) as last year (ERC 2018). It is made to disconnect a dc current with a nominal voltage of 48V safely. 
 It was sponsored by Schaltbau GmbH (https://www.schaltbau-gmbh.com). We are very happy with the build quality and reliability! It is recommended to use an emergency switch of this kind, as AC switches don't reliably disconnect DC power sources!  
+
+Here the link to the switch itself: https://www.schaltbau-gmbh.com/en/Products/Contactors/Single-and-double-pole-emergency-switches/S100-80-Series/
