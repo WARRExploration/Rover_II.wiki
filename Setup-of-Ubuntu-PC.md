@@ -19,6 +19,7 @@ Update system by typing
 To enable ssh connections, install openssh: `sudo apt install openssh-server`
 
 # Setup eduroam
+[official Ubuntu help page](https://wiki.ubuntuusers.de/WLAN/wpa_supplicant/)
 add the file `/etc/wpa_supplicant/wpa_supplicant.conf`
 <pre>
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
@@ -43,14 +44,16 @@ network={
 replace the X with the lrz username and the Y with the hash of the password.
 You can look up those information on our private warr wiki.
 
-# Setup VPN
+add following lines to the file `/etc/network/interfaces`
+```
+auto wlp58s0
+iface wlp58s0 inet dhcp
+        wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+
+```
+reboot
 
 # Install ROS Melodic
-Simply follow the instructions at [Install ROS Melodic on Ubunutu](http://wiki.ros.org/melodic/Installation/Ubuntu)  
-Afterwards, install the catkin-tools package using this guide [Install Catkin-Tools](https://catkin-tools.readthedocs.io/en/latest/installing.html)
 
-# Further packages
-## tmuxinator
-`sudo apt install tmuxinator`
-
+# Setup VPN
 
