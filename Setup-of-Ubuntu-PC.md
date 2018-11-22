@@ -44,7 +44,7 @@ replace the X with the lrz username and the Y with the hash of the password.
 You can look up those information on our private warr wiki.
 
 # Install ROS Melodic
-Simply follow the instructions at [Install ROS Melodic on Ubunutu](http://wiki.ros.org/melodic/Installation/Ubuntu)
+Simply follow the instructions at [Install ROS Melodic on Ubunutu](http://wiki.ros.org/melodic/Installation/Ubuntu)  
 Afterwards, install the catkin-tools package using this guide [Install Catkin-Tools](https://catkin-tools.readthedocs.io/en/latest/installing.html)
 
 # Setup VPN
