@@ -37,7 +37,7 @@ network={
 	#anonymous_identity="anonymous@mwn.de" # bzw. anonymous@heimat-uni-realm
 	
 	# alternativ einen Passwort-Hash erstellen: https://wlan.lrz.de/cgi-bin/nt-password-hash.py 
-	password="hash:<b>YYYYYYYYYYYYYYYYYYYYY</b>"
+	password=hash:<b>YYYYYYYYYYYYYYYYYYYYY</b>
 }
 </pre>
 replace the X with the lrz username and the Y with the hash of the password.
