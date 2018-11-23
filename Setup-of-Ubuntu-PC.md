@@ -54,6 +54,29 @@ iface wlp58s0 inet dhcp
 reboot
 
 # Install ROS Melodic
+Follow the instructions on [this](http://wiki.ros.org/melodic/Installation/Ubuntu) site.
+Install catkin command line tools from [this](https://catkin-tools.readthedocs.io/en/latest/installing.html) site.
 
 # Setup VPN
+Install the openVPN client with `sudo apt-get install openvpn -y`
 
+Download the `****.ovpn` file from the vpn portal linked in the private warr wiki, move it to the folder `/etc/openvpn` and rename the ending to `.config`.
+
+Open the file and change the line `auth-users-pass` to `auth-users-pass .secrets`.
+
+Create the file `.secrets` (in the same directory) and write in the first line the username and in the second line the password from the private warr wiki.
+
+uncomment the line `AUTOSTART=”all”` int the file `/etc/default/openvpn` 
+
+run following code lines to enable VPN on boot 
+```
+sudo systemctl enable openvpn@client.service
+sudo systemctl daemon-reload
+sudo service openvpn start
+```
+reboot the system
+
+([more information](https://www.smarthomebeginner.com/configure-openvpn-to-autostart-linux/))
+
+# tmuxinator
+follow the [installation guide](https://github.com/tmuxinator/tmuxinator)
