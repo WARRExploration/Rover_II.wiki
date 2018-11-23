@@ -18,6 +18,10 @@ Update system by typing
 # Setup ssh
 To enable ssh connections, install openssh: `sudo apt install openssh-server`
 
+Enable the ssh service by typing `sudo systemctl enable ssh`
+
+Start the ssh service by typing `sudo systemctl start ssh`
+
 # Setup eduroam
 [official Ubuntu help page](https://wiki.ubuntuusers.de/WLAN/wpa_supplicant/)
 add the file `/etc/wpa_supplicant/wpa_supplicant.conf`
