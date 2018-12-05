@@ -64,7 +64,7 @@ Install catkin command line tools from [this](https://catkin-tools.readthedocs.i
 # Setup VPN
 Install the openVPN client with `sudo apt-get install openvpn -y`
 
-Download the `****.ovpn` file from the vpn portal linked in the private warr wiki, move it to the folder `/etc/openvpn` and rename the ending to `.config`.
+Download the `****.ovpn` file from the vpn portal linked in the private warr wiki, move it to the folder `/etc/openvpn` and rename the ending to `.conf`.
 
 Open the file and change the line `auth-users-pass` to `auth-users-pass .secrets`.
 
