@@ -22,8 +22,3 @@ The first one is a 12s 44V 5000mAh LiPo that will deliver current to all motors 
 https://www.stefansliposhop.de/Akkus/SLS-XTRON/SLS-XTRON-STICKPACK/SLS-XTRON-5000mAh-12S1P-44-4V-30C-60C-SP::1389.html (30.10.2018)
 
 The second LiPo has 6s 22V 3000mAh. It will be used for our processing unit and therefor feature no emergency capability as this could potentially harm Software and Hardware.
-
-### Microcontroller
-Several Micro-controllers are needed in all our PCB's. Each driver for the BLDC motors will feature it's own Micro controller as well as the PCB that will charge our LiPo's. The Microcontroller we decided to use is the STM32F40X_LQFP64.
-
-https://www.st.com/resource/en/datasheet/dm00037051.pdf (29.10.2018)
