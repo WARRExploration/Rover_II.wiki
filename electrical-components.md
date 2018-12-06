@@ -1,5 +1,14 @@
 ##### Here, all electrical components will be documented over time as we progress.
 
+### Microcontroller
+As Microcontroller we will use the same throughout the entire system. This will simplify PCB-design and debugging. The exact microcontroller is a STM32F446RET6 we got kindly sponsored by STMicro.
+
+Here the datasheet: https://www.st.com/resource/en/datasheet/stm32f446re.pdf (06.12.2018)
+
+As this micro controllers are delivered in a QFP-package we are using STMicro's NUCLEO boards to test all of our circuits first.
+
+They are available here including schematics and other information: https://www.st.com/en/microcontrollers/stm32f446re.html#design-scroll (06.12.2018)
+
 ### Emergency switch
 We will use the same emergency switch (S100/80) as last year (ERC 2018). It is made to disconnect a dc current with a nominal voltage of 48V safely. 
 It was sponsored by **Schaltbau GmbH** (https://www.schaltbau-gmbh.com). We are very happy with the build quality and reliability! It is recommended to use an emergency switch of this kind, as AC switches don't reliably disconnect DC power sources!  
