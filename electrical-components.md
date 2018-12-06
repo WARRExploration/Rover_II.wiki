@@ -1,7 +1,7 @@
 ##### Here, all electrical components will be documented over time as we progress.
 
 ### Microcontroller
-As Microcontroller we will use the same throughout the entire system. This will simplify PCB-design and debugging. The exact microcontroller is a STM32F446RET6 we got kindly sponsored by STMicro.
+As Microcontroller we will use the same throughout the entire system. This will simplify PCB-design and debugging. The exact microcontroller is a **STM32F446RET6** we got kindly sponsored by **STMicro**.
 
 Here the datasheet: https://www.st.com/resource/en/datasheet/stm32f446re.pdf (06.12.2018)
 
