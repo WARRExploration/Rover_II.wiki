@@ -23,6 +23,8 @@ Enable the ssh service by typing `sudo systemctl enable ssh`
 Start the ssh service by typing `sudo systemctl start ssh`
 
 # Setup eduroam
+Create a `.pem` file with the certificate from the warr wiki in it. (currently `/home/exploration/eduroam_cert.pem`)
+
 [official Ubuntu help page](https://wiki.ubuntuusers.de/WLAN/wpa_supplicant/)
 add the file `/etc/wpa_supplicant/wpa_supplicant.conf`
 <pre>
@@ -31,22 +33,22 @@ update_config=1
 country=DE
 
 network={
-	ssid="eduroam"
-	key_mgmt=WPA-EAP
-	eap=PEAP
-	ca_cert="/etc/ssl/certs/Deutsche_Telekom_Root_CA_2.pem" # muss zum Radius-Real bzw. Radius-Server passen
-	phase2="auth=MSCHAPV2"
-	identity="<b>xxXXxxx</b>@eduroam.mwn.de" # eduroam.mwn.de ggf. durch das passende Radius-Realm ersetzen
-	domain_suffix_match="radius.lrz.de" # die Option ist nur bei neueren wpa_supplicant-Versionen verfügbar, muss zum Radius-Realm bzw. Radius-Server passen 
-	subject_match="radius.lrz.de" # für ältere Versionen, ist schwächer als domain_suffix_match, muss zum Radius-Realm bzw. Radius-Server passen
-	#anonymous_identity="anonymous@mwn.de" # bzw. anonymous@heimat-uni-realm
-	
-	# alternativ einen Passwort-Hash erstellen: https://wlan.lrz.de/cgi-bin/nt-password-hash.py 
-	password=hash:<b>YYYYYYYYYYYYYYYYYYYYY</b>
+  ssid="eduroam"
+  key_mgmt=WPA-EAP
+  pairwise=CCMP
+  group=CCMP TKIP
+  eap=PEAP
+  ca_cert="<b>path/to/certificate.pem</b>"
+  identity="<b>xxXXxxx</b>@eduroam.mwn.de"
+  domain_suffix_match="radius.lrz.de"
+  phase2="auth=MSCHAPV2"
+  password=hash:<b>YYYYYYYYYYYYYYYYYYYYY</b>
+  anonymous_identity="anonymouscat@eduroam.mwn.de"
 }
 </pre>
 replace the X with the lrz username and the Y with the hash of the password.
 You can look up those information on our private warr wiki.
+**ATTENTION:** the path has to be absolute (/home/exploration/... instead of ~/...)
 
 add following lines to the file `/etc/network/interfaces`
 ```
