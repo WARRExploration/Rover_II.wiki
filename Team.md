@@ -32,20 +32,20 @@
 
 **Thomas Oberrauch** | Member Electroncis| __
 
-**Alexander Schwarz** | Member Software| __
-
 ***
 
-**Yann Fabel** | Member Software| __
+**Alexander Schwarz** | Member Software| __
 
-**Alexandra Graß** | Member Software| __
+**Yann Fabel** | Member Software| _HW Interface_
 
-**Stanislav Lukyanenko** | Member Software| __
+**Alexandra Graß** | Member Software| _Simulation_
 
-**Vibhu Kumar** | Member Software| __
+**Stanislav Lukyanenko** | Member Software| _Automation_
 
-**Felicia Pheik Huei Gan** | Member Software| __
+**Vibhu Kumar** | Member Software| _Automation_
+
+**Felicia Pheik Huei Gan** | Member Software| _Simulation_
 
 **Felix Bode** | Member Software| __
 
-**Valentin Starlinger** | Member Software| __
+**Valentin Starlinger** | Member Software| _Automation_
