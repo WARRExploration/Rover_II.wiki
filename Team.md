@@ -2,11 +2,15 @@
 # Team
 **Marco Schewa** | Project Leader | _RF systems_
 
+***
+
 **Laurin Schweigert** | Subsystem Leader Mechanics | _Rover structure_
 
 **Michael Ebnicher** | Subsystem Leader Electronics | _Electronic PCB design_
 
 **Markus Gögele** | Subsystem Leader Software | _generel Software_
+
+***
 
 **Achim Heß** | Member Mechanics | __
 
@@ -20,6 +24,8 @@
 
 **Sebastian Butschle** | Member Mechanics | __
 
+***
+
 **Maximilian Gögele** | Member Electroncis| __
 
 **Florian Geiser** | Member Electroncis| __
@@ -27,6 +33,8 @@
 **Thomas Oberrauch** | Member Electroncis| __
 
 **Alexander Schwarz** | Member Software| __
+
+***
 
 **Yann Fabel** | Member Software| __
 
