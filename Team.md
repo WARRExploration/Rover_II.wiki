@@ -26,14 +26,18 @@
 
 **Thomas Oberrauch** | Member Electroncis| __
 
-**Brendan Mance** | Member Software| __
+**Alexander Schwarz** | Member Software| __
 
-**Brendan Mance** | Member Software| __
+**Yann Fabel** | Member Software| __
 
-**Brendan Mance** | Member Software| __
+**Alexandra Graß** | Member Software| __
 
-**Brendan Mance** | Member Software| __
+**Stanislav Lukyanenko** | Member Software| __
 
-**Brendan Mance** | Member Software| __
+**Vibhu Kumar** | Member Software| __
 
-**Brendan Mance** | Member Software| __
+**Felicia Pheik Huei Gan** | Member Software| __
+
+**Felix Bode** | Member Software| __
+
+**Valentin Starlinger** | Member Software| __
