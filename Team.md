@@ -34,7 +34,7 @@
 
 ***
 
-**Alexander Schwarz** | Member Software| __
+**Alexander Schwarz** | Member Software| _Arm Software_
 
 **Yann Fabel** | Member Software| _HW Interface_
 
@@ -46,6 +46,6 @@
 
 **Felicia Pheik Huei Gan** | Member Software| _Simulation_
 
-**Felix Bode** | Member Software| __
+**Felix Bode** | Member Software| _Arm Software_
 
 **Valentin Starlinger** | Member Software| _Automation_
