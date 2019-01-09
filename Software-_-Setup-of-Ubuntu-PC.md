@@ -51,6 +51,7 @@ You can look up those information on our private warr wiki.
 **ATTENTION:** the path has to be absolute (/home/exploration/... instead of ~/...)
 
 add following lines to the file `/etc/network/interfaces`
+
 ```
 auto wlp58s0
 iface wlp58s0 inet dhcp
@@ -63,6 +64,24 @@ reboot
 Follow the instructions on [this](http://wiki.ros.org/melodic/Installation/Ubuntu) site.
 Install catkin command line tools from [this](https://catkin-tools.readthedocs.io/en/latest/installing.html) site.
 
+## Minimal development setup
+Install ros and catkin, then
+
+```
+$ cd any/where/you/want  
+$ mkdir min_ws  
+$ mkdir min_ws/src
+$ cd min_ws  
+$ catkin init
+$ cd src
+$ git clone https://github.com/WARRExploration/Rover_II.git
+$ cd ..
+$ source devel/setup.sh
+$ catkin build
+
+to test: e.g. the command from slack: 
+$ roslaunch urdf_tutorial display.launch model:='$(find rover_config)/urdf/rover.urdf'
+```
 # Setup VPN
 Install the openVPN client with `sudo apt-get install openvpn -y`
 
