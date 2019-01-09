@@ -68,19 +68,18 @@ Install catkin command line tools from [this](https://catkin-tools.readthedocs.i
 Install ros and catkin, then
 
 ```
-$ cd any/where/you/want  
-$ mkdir min_ws  
-$ mkdir min_ws/src
-$ cd min_ws  
-$ catkin init
-$ cd src
-$ git clone https://github.com/WARRExploration/Rover_II.git
-$ cd ..
-$ source devel/setup.sh
-$ catkin build
+cd any/where/you/want  
+mkdir -p min_ws/src
+cd min_ws  
+catkin init
+cd src
+git clone https://github.com/WARRExploration/Rover_II.git
+cd ..
+catkin build
+source devel/setup.sh
 
-to test: e.g. the command from slack: 
-$ roslaunch urdf_tutorial display.launch model:='$(find rover_config)/urdf/rover.urdf'
+# to test: e.g. the command from slack: 
+roslaunch urdf_tutorial display.launch model:='$(find rover_config)/urdf/rover.urdf'
 ```
 # Setup VPN
 Install the openVPN client with `sudo apt-get install openvpn -y`
