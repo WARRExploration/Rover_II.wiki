@@ -1,5 +1,5 @@
-# Install Ubuntu 18.4 on Intel NUC
-Get 64-bit version Ubuntu 18.4 from [Ubuntu 18.4 releases](http://releases.ubuntu.com/18.04/) and [create bootable USB Stick](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-ubuntu) (SD-card does not work, as the BIOS of Intel does not support booting from SD-Card).
+# Install Ubuntu 18.04 on Intel NUC
+Get 64-bit version Ubuntu 18.4 from [Ubuntu 18.04 releases](http://releases.ubuntu.com/18.04/) and [create bootable USB Stick](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-ubuntu) (SD-card does not work, as the BIOS of Intel does not support booting from SD-Card).
 
 
 Follow install instructions:
