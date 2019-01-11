@@ -76,7 +76,7 @@ cd src
 git clone https://github.com/WARRExploration/Rover_II.git
 cd ..
 catkin build
-source devel/setup.sh
+source devel/setup.bash
 
 # to test: e.g. the command from slack: 
 roslaunch urdf_tutorial display.launch model:='$(find rover_config)/urdf/rover.urdf'
