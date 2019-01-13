@@ -80,6 +80,9 @@ source devel/setup.bash
 
 # to test: e.g. the command from slack: 
 roslaunch urdf_tutorial display.launch model:='$(find rover_config)/urdf/rover.urdf'
+
+# if the robot model is not visible in RViz:
+export LC_NUMERIC="en_US.UTF-8"
 ```
 # Setup VPN
 Install the openVPN client with `sudo apt-get install openvpn -y`
