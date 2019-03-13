@@ -1,9 +1,16 @@
+### Setup
 To get the simulation you will need the [rover_sim](https://github.com/WARRExploration/rover_sim) and [this](https://github.com/WARRExploration/Rover_II) repository and their dependencies. (joy, teleop_twist_joy, [roboticsgroup_gazebo_plugins](https://github.com/roboticsgroup/roboticsgroup_gazebo_plugins), urdf_tutorial).
 
 To launch the simulation use the command
 ```
 roslaunch rover_sim simulation_joy.launch
 ```
+### Control
+#### GUI
+There should be a GUI where you can change the speed (linear, angular)
+
+#### Gamepad
+Keep `A` pressed and use the left joystick to drive around. Activate Powermode by holding `B` instead of `À`
 
 ### Troubleshooting
 #### roboticsgroup_gazebo_plugins
