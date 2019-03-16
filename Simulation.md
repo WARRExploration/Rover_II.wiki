@@ -1,5 +1,5 @@
 ### Setup
-To get the simulation you will need the [rover_sim](https://github.com/WARRExploration/rover_sim) and [this](https://github.com/WARRExploration/Rover_II) repository and their dependencies. (joy, teleop_twist_joy, [roboticsgroup_gazebo_plugins](https://github.com/roboticsgroup/roboticsgroup_gazebo_plugins), urdf_tutorial).
+To get the simulation you will need the [rover_sim](https://github.com/WARRExploration/rover_sim) and [this](https://github.com/WARRExploration/Rover_II) repository and their dependencies. (joy, teleop_twist_joy, [~~roboticsgroup_gazebo_plugins~~](https://github.com/roboticsgroup/roboticsgroup_gazebo_plugins), urdf_tutorial).
 
 To launch the simulation use the command
 ```
@@ -14,6 +14,7 @@ Keep `A` pressed and use the left joystick to drive around. Activate Powermode b
 
 ### Troubleshooting
 #### roboticsgroup_gazebo_plugins
+**not needed anymore**
 I had problems to build this plugin because I had a protobuf version which was not compatible with gazebo I suppose.
 I solved the issue by downgrading my current version of `libprotobuf-dev` to the version 3.0.0
 I did that by executing the command 
