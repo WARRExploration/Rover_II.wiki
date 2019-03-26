@@ -10,5 +10,7 @@
 * [Simulation](https://github.com/WARRExploration/Rover_II/wiki/Simulation)
 * [CAN Bus Configuration](https://github.com/WARRExploration/Rover_II/wiki/Software-_-CAN-Bus-Configuration)
 * [Automation](https://github.com/WARRExploration/rover_automation/wiki)
+# Mechanics
+* [Off-the-Shelf Parts List](https://github.com/WARRExploration/Rover_II/wiki/Structure-Parts-List)
 # [Team](https://github.com/WARRExploration/Rover_II/wiki/Team)
 # [Lessons Learned](https://github.com/WARRExploration/Rover_II/wiki/Rover_I-lessons-learned)
