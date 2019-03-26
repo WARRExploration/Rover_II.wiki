@@ -12,5 +12,6 @@
 * [Automation](https://github.com/WARRExploration/rover_automation/wiki)
 # Mechanics
 * [Off-the-Shelf Parts List](https://github.com/WARRExploration/Rover_II/wiki/Structure-Parts-List)
+* [Scientific Papers](https://github.com/WARRExploration/Rover_II/wiki/Structure-Scientific-Papers)
 # [Team](https://github.com/WARRExploration/Rover_II/wiki/Team)
 # [Lessons Learned](https://github.com/WARRExploration/Rover_II/wiki/Rover_I-lessons-learned)
