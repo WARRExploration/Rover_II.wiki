@@ -1,0 +1,2 @@
+### Belastung Schneckenräder
+https://www.researchgate.net/publication/319010313_Load_capacity_of_worm_gear_transmission_from_aspect_of_maximal_use_of_available_resources
