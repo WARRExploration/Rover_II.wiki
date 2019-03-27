@@ -6,3 +6,6 @@
 http://metall.shop-010.de/metall-p3715h77s452-%D8-250-x-5-mm-Alumini.html (Rohr)
 https://metallstore24.de/aluminium-scheibe-5mm (Scheibe Aufhängung)
 https://www.stahl-shop24.de/alu-l-profil-15x15x2-2000 (L-Profil)
+
+# Bohrer
+https://www.buerkle.de/de/icesampler#similar
