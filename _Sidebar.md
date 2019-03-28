@@ -1,4 +1,5 @@
 # [Home](https://github.com/WARRExploration/Rover_II/wiki)
+* [Guide for new members](https://github.com/WARRExploration/Rover_II/wiki/Guide-for-new-members)
 
 # Electronics
 * [BLDC Driver](https://github.com/WARRExploration/Rover_II/wiki/Electronic-_-BLDC-driver)
