@@ -1,0 +1,53 @@
+This page is targeted to new members to give them a small overview on what is needed to work on the project.
+
+## [ERC](http://roverchallenge.eu/)
+* [Rules](https://drive.google.com/file/d/1Wpz6J97owjY3WWzOy4EHb4vkWDzhBG5X/view)
+## Github
+* [Rover II](https://github.com/WARRExploration/Rover_II)
+  * rover_config: all the configuration files (urdf, ...)
+  * rover_control: files to set up ros_control controller
+* [Simulation](https://github.com/WARRExploration/rover_sim) 
+* [Automation](https://github.com/WARRExploration/rover_automation)
+* [Arm](https://github.com/WARRExploration/rover_arm)
+* [GUI](https://github.com/WARRExploration/rover_gui)
+* [Electronics](https://github.com/WARRExploration/rover_electronics)
+
+## Software 
+### Linux (Ubuntu 18.04)
+* [Ubuntu tutorials](https://tutorials.ubuntu.com/)
+* [Dualboot](https://hackernoon.com/installing-ubuntu-18-04-along-with-windows-10-dual-boot-installation-for-deep-learning-f4cd91b58557) ([german](https://wiki.ubuntuusers.de/Dualboot/))
+* [Virtual Machine](https://linuxhint.com/install_ubuntu_18-04_virtualbox/)
+* [ubuntuusers (german)](https://wiki.ubuntuusers.de/Startseite/)
+* [Cheatsheet](https://www.cheatography.com/tag/ubuntu/)
+
+### Git
+* [Tutorials](http://rogerdudler.github.io/git-guide/)
+* [Branching](https://learngitbranching.js.org/)
+* [Videos](https://git-scm.com/videos)
+* [More informations](http://try.github.io/)
+* [Cheatsheet](https://www.git-tower.com/blog/git-cheat-sheet)
+
+### ROS (Melodic)
+* [Official Wiki](http://wiki.ros.org/)
+  * [Installation](http://wiki.ros.org/melodic/Installation)
+  * [Tutorials](http://wiki.ros.org/ROS/Tutorials)
+* [clearpathrobotics](http://www.clearpathrobotics.com/assets/guides/ros/Practical%20Example.html)
+* the construct
+  * [website](http://www.theconstructsim.com/ros-for-beginners/)
+  * [youtube](https://www.youtube.com/channel/UCt6Lag-vv25fTX3e11mVY1Q)
+* [ETH Zürich](http://www.rsl.ethz.ch/education-students/lectures/ros.html)
+
+### Gazebo
+* [official tutorials](http://gazebosim.org/tutorials)
+* [ROS implementation](http://wiki.ros.org/gazebo_ros_pkgs)
+
+## Techniques
+### SLAM
+* [Great lecture by Claus Brenner](https://www.youtube.com/playlist?list=PLpUPoM7Rgzi_7YWn14Va2FODh7LzADBSm)
+
+## Programming languages
+### C++
+* [learn c++](https://www.learn-cpp.org/en/)
+
+### Python
+* [learn python](https://www.learnpython.org/)
