@@ -41,6 +41,10 @@ This page is targeted to new members to give them a small overview on what is ne
 * [official tutorials](http://gazebosim.org/tutorials)
 * [ROS implementation](http://wiki.ros.org/gazebo_ros_pkgs)
 
+### Development setup
+ * [where to install the repositories](https://github.com/WARRExploration/Rover_II/wiki/Software-_-Setup-of-Ubuntu-PC#minimal-development-setup)
+
+
 ## Techniques
 ### SLAM
 * [Great lecture by Claus Brenner](https://www.youtube.com/playlist?list=PLpUPoM7Rgzi_7YWn14Va2FODh7LzADBSm)
