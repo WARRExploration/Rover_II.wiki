@@ -42,7 +42,7 @@ This page is targeted to new members to give them a small overview on what is ne
 * [ROS implementation](http://wiki.ros.org/gazebo_ros_pkgs)
 
 ### Development setup
- * [where to install the repositories](https://github.com/WARRExploration/Rover_II/wiki/Software-_-Setup-of-Ubuntu-PC#minimal-development-setup)
+ * [where to install the repositories on your machine](https://github.com/WARRExploration/Rover_II/wiki/Software-_-Setup-of-Ubuntu-PC#minimal-development-setup)
 
 
 ## Techniques
