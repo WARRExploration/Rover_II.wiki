@@ -45,7 +45,7 @@ L scripts                    # (python) scripts to generate various objects we n
                                # reference the correct texture
   L names              # very similar structure to scripts/landmarks/
     L generate_names.py     # you will edit this script to create a model
-                            # with your name in models/names/
+                            # with a texture of your name in models/names/
                             # which will then be included in the simulation
 
   L generate_random_heightmap.py    # heightmap mesh model (for the rover to drive on) from random noise
@@ -55,9 +55,21 @@ L worlds                    # gazebo world-sdf-files, specifies which models to 
   L erc2018.world           # the world we currently use
                             # you will add your name model in here to be included in the credits
 ```
-
-
-
+##
+Please check that your simulation works correctly by running `roslaunch rover_sim simulation_joy.launch
+`. The name credits are below the terrain surface in Gazebo, you may need to rotate the camera to see them by pressing shift then click and drag. Stop the simulation with Ctrl+C.
+##
+Navigate to `scripts/names/` and open `generate_names.py` in a text editor (e.g. Visual Studio Code). At the bottom of the file you will see the names to be generated. Add your name at a suitable location, the 6-number-String specifies the pose of the name, position and rotation in the format `"x y z roll pitch yaw"`
+##
+Run the script in the terminal with `python generate_names.py`. You have to be in the correct folder. Check that the model is generated at `models/names/YourName`
+##
+Open the erc2018.world file. At the bottom of the file you will see the name models to be included. Add your name
+##
+Run the simulation and check that your name is visible and at a good position.
+##
+Stage all the necessary files with `git add fi/le`. Check it with `git status`. Run `git commit -m "a sensible message, like 'added my name'"`. Run `git push`. You'll need your GitHub credentials. If you aren't authorized on the repository ask Markus
+##
+Thank you :)
 
 
 
