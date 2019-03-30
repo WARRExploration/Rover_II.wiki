@@ -1,4 +1,4 @@
-To make sure that you know your way around the project structure, are able to launch the simulation with the latest updates by other team members, and are able to add your own updates, please add your name to the credits inside the simulation. For experienced coders this task should not take more than 10 minutes. 
+To make sure that you know your way around the project structure, are able to launch the simulation with the latest updates by other team members, and are able to add your own updates, please add your name to the credits inside the simulation. For experienced coders this task should take about 10 minutes. 
 
 If you have problems, or questions about, setting up your development environment, getting the simulation to run, finding the correct changes to make in the code, pushing your changes to other team members, or anything else, please don't hesitate to ask your team members, we are happy to help.
 
