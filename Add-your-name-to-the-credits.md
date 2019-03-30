@@ -10,7 +10,7 @@ the rover subsystems, which correspond to the GitHub repositories, in seperate f
 
 ##
 Please set up your [Catkin workspace](https://github.com/WARRExploration/Rover_II/wiki/Software-_-Setup-of-Ubuntu-PC#minimal-development-setup) on a Ubuntu computer or virtual machine, if you don't already have done so. Make sure that the `rover_sim` and `Rover_II` repositories are present. Pull in the latest changes by navigating to each repository inside the src folder, and from there running `git pull`
-
+##
 All changes we make during this tutorial are inside `rover_sim`, so please navigate there. As of 2019-03-30, you will see the following folder structure:
 ```
 rover_sim
@@ -63,8 +63,7 @@ Navigate to `scripts/names/` and open `generate_names.py` in a text editor (e.g.
 ##
 Run the script in the terminal with `python generate_names.py`. You have to be in the correct folder. Check that the model is generated at `models/names/YourName`
 ##
-Open the erc2018.world file. At the bottom of the file you will see the name models to be included. Add your name
-##
+Open the `erc2018.world` file. At the bottom of the file you will see the name models to be included. Add your name.
 Run the simulation and check that your name is visible and at a good position.
 ##
 Stage all the necessary files with `git add fi/le`. Check it with `git status`. Run `git commit -m "a sensible message, like 'added my name'"`. Run `git push`. You'll need your GitHub credentials. If you aren't authorized on the repository ask Markus
