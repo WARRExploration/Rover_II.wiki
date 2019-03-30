@@ -57,7 +57,7 @@ L worlds                    # gazebo world-sdf-files, specifies which models to 
 ```
 ##
 Please check that your simulation works correctly by running `roslaunch rover_sim simulation_joy.launch
-`. The name credits are below the terrain surface in Gazebo, you may need to rotate the camera to see them by pressing shift then click and drag. Stop the simulation with Ctrl+C.
+`. The name credits are below the terrain surface in Gazebo, you may need to rotate and move the camera to see them by pressing shift or ctrl, then click and drag. Stop the simulation with Ctrl+C.
 ##
 Navigate to `scripts/names/` and open `generate_names.py` in a text editor (e.g. Visual Studio Code). At the bottom of the file you will see the names to be generated. Add your name at a suitable location, the 6-number-String specifies the pose of the name, position and rotation in the format `"x y z roll pitch yaw"`
 ##
