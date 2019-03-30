@@ -74,6 +74,7 @@ cd main_ws
 catkin init
 cd src
 git clone https://github.com/WARRExploration/Rover_II.git
+git clone https://github.com/WARRExploration/rover_sim.git
 cd ..
 catkin build
 source devel/setup.bash
@@ -81,7 +82,6 @@ source devel/setup.bash
 # to test: e.g. the following command: 
 roslaunch urdf_tutorial display.launch model:='$(find rover_config)/urdf/rover.urdf'
 # or as of 2019-03-30 the simulation is started with
-# for this you also need to git clone rover_sim
 roslaunch rover_sim simulation_joy.launch
 
 # if the robot model is not visible in RViz:
