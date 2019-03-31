@@ -9,7 +9,7 @@ On our rover and on our personal development computers, we are working inside a 
 the rover subsystems, which correspond to the GitHub repositories, in seperate folders inside the src directory, e.g. `workspace/src/rover_sim`. These folders act as ROS packages, so we can use the ROS command `roslaunch` to start the simulation or other subsystems. This wiki contains helpful links and more information if you want to understand further how all these programs work together.
 
 ##
-Please set up your [Catkin workspace](https://github.com/WARRExploration/Rover_II/wiki/Software-_-Setup-of-Ubuntu-PC#minimal-development-setup) on a Ubuntu computer or virtual machine, if you don't already have done so. Make sure that the `rover_sim` and `Rover_II` repositories are present. Pull in the latest changes by navigating to each repository inside the src folder, and from there running `git pull`
+Please [set up your Catkin workspace](https://github.com/WARRExploration/Rover_II/wiki/Software-_-Setup-of-Ubuntu-PC#minimal-development-setup) on a Ubuntu computer or virtual machine, if you don't already have done so. Make sure that the `rover_sim` and `Rover_II` repositories are present. Pull in the latest changes by navigating to each repository inside the src folder, and from there running `git pull`
 ##
 All changes we make during this tutorial are inside `rover_sim`, so please navigate there. As of 2019-03-31, you will see the following folder structure:
 ```
