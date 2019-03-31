@@ -1,6 +1,6 @@
 To make sure that you know your way around the project structure, are able to launch the simulation with the latest updates by other team members, and are able to add your own updates, please add your name to the credits inside the simulation. For experienced coders this task should take about 10 minutes. 
 
-If you have problems, or questions about, setting up your development environment, getting the simulation to run, finding the correct changes to make in the code, pushing your changes to other team members, or anything else, please don't hesitate to ask your team members, we are happy to help.
+If you have problems, or questions about, setting up your development environment, getting the simulation to run, finding the correct changes to make in the code, pushing your changes to other team members, or anything else, don't hesitate to ask your team members, we are happy to help.
 
 ***
 To test our rover location, movement and planning algorithms, we have created a 3D environment and robot model in the simulation software Gazebo. We are using RViz (a visualization tool in ROS) to collect data like camera streams or motor positions from Gazebo (and later the real-world rover), and to plan which actions the rover should undertake. We communicate between the programs using ROS topics (you can show all the current information streams while the simulation is going by running `rostopic echo`+ one of the rostopics listed in the tab-autocompletion)
@@ -56,7 +56,7 @@ L worlds                    # gazebo world-sdf-files, specifies which models to 
                             # you will add your name model in here to be included in the credits
 ```
 ##
-Please check that your simulation works correctly by running `roslaunch rover_sim simulation_joy.launch
+Check that your simulation works correctly by running `roslaunch rover_sim simulation_joy.launch
 `. The name credits are below the terrain surface in Gazebo, you may need to rotate and move the camera to see them by pressing shift or ctrl, then click and drag. Stop the simulation with Ctrl+C.
 ##
 Navigate to `scripts/names/` and open `generate_names.py` in a text editor (e.g. Visual Studio Code). At the bottom of the file you will see the names to be generated. Add your name at a suitable location, the 6-number-String specifies the pose of the name, position and rotation in the format `"x y z roll pitch yaw"`
