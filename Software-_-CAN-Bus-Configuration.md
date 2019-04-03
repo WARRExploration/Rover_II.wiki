@@ -32,7 +32,7 @@ When there is a physical CAN controller available, the interface is configured u
 ### Serial CAN interface using USB-to-CAN driver
 Load the serial CAN module and check the corresponding device name after you plugged in the USB-to-CAN driver into a USB Port, e.g. using `tail`. It should be similar to ttyACM0.
 ```
-~$ sudo modprobe can
+~$ sudo modprobe slcan
 ~$ tail /var/log/kern.log
 ...
 kernel: [ ] cdc_acm 1-4.2.3:1.0: ttyACM0: USB ACM device
