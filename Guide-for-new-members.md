@@ -1,7 +1,13 @@
 This page is targeted to new members to give them a small overview on what is needed to work on the project.
 
 ## [ERC](http://roverchallenge.eu/)
-* [Rules](https://drive.google.com/file/d/1Wpz6J97owjY3WWzOy4EHb4vkWDzhBG5X/view)
+* [Rules](https://drive.google.com/file/d/1WACCAxlsWyCAJRKPp5g-gKlsc1r-9Odx/view)
+* [ERC 2019 Info Guide](https://drive.google.com/open?id=1jN3GCLPybPin3HMd_D8zdEEg8VfHm-5x)
+
+## Communication
+* [WARR Exploration Slack](https://warrexploration.slack.com) (you will need a @warr.de email)
+* [ERC Mattermost](https://mattermost.roverchallenge.eu/) ([register](https://mattermost.roverchallenge.eu/signup_email))
+
 ## Github
 * [Rover II](https://github.com/WARRExploration/Rover_II)
   * rover_config: all the configuration files (urdf, ...)
