@@ -6,7 +6,7 @@ This page is targeted to new members to give them a small overview on what is ne
 
 ## Communication
 * [WARR Exploration Slack](https://warrexploration.slack.com) (you will need a @warr.de email)
-* [ERC Mattermost](https://mattermost.roverchallenge.eu/) ([register](https://mattermost.roverchallenge.eu/signup_email))
+* [ERC Mattermost](https://mattermost.roverchallenge.eu/) ([register](https://mattermost.roverchallenge.eu/signup_email?id=781oed37mjnh7y19dmgig9og9a), username: firstname-lastname.warr)
 
 ## Github
 * [Rover II](https://github.com/WARRExploration/Rover_II)
