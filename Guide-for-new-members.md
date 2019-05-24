@@ -50,6 +50,8 @@ This page is targeted to new members to give them a small overview on what is ne
 ### Development setup
  * [where to install the repositories on your machine](https://github.com/WARRExploration/Rover_II/wiki/Software-_-Setup-of-Ubuntu-PC#minimal-development-setup)
 
+### Project introduction
+ * We have a tutorial task for new members of the software team: [Add your name to the Credits](https://github.com/WARRExploration/rover_sim/wiki/Project-introduction:-Add-your-name-to-the-credits)
 
 ## Techniques
 ### SLAM
