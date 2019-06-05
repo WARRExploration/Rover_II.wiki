@@ -1,5 +1,3 @@
-
-# Cameras
 - Sponsored industrial cameras from [IDS](https://de.ids-imaging.com/store/products/cameras/ids-family/cp.html)
 - Current plan is to have two [UI-3280CP](https://de.ids-imaging.com/store/products/cameras/ui-3280cp-rev-2.html) cameras for stereo vision
 ## Resolution calculation
