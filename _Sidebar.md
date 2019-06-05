@@ -19,5 +19,6 @@
 # Mechanics
 * [Off-the-Shelf Parts List](https://github.com/WARRExploration/Rover_II/wiki/Structure-Parts-List)
 * [Scientific Papers](https://github.com/WARRExploration/Rover_II/wiki/Structure-Scientific-Papers)
+* [Camera Resolution](https://github.com/WARRExploration/Rover_II/wiki/Camera-IDS-resolution-calculation)
 # [Team](https://github.com/WARRExploration/Rover_II/wiki/Team)
 # [Lessons Learned](https://github.com/WARRExploration/Rover_II/wiki/Rover_I-lessons-learned)
