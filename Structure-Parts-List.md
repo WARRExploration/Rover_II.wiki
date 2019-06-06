@@ -15,3 +15,4 @@
 - Sponsored industrial cameras from [IDS](https://de.ids-imaging.com/store/products/cameras/ids-family/cp.html)
 - Current plan is to have two [UI-3280CP](https://de.ids-imaging.com/store/products/cameras/ui-3280cp-rev-2.html) cameras for stereo vision
 - [Resolution calculation How-to](https://github.com/WARRExploration/Rover_II/wiki/Camera-IDS-resolution-calculation)
+- Additionally we still have 2 monochrome cameras with a wide FOV of almost 180° from last years rover
